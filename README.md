@@ -1,6 +1,22 @@
-# Sweep
+<p align="center">
+  <img src="docs/icon.png" width="128" alt="Sweep app icon">
+</p>
 
-A native macOS app that shows what's filling up your disk and helps you clean it up safely.
+<h1 align="center">Sweep</h1>
+
+<p align="center">
+  A native macOS app that shows what's filling up your disk and helps you clean it up safely.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/macOS-14%2B-111?logo=apple&logoColor=white" alt="macOS 14+">
+  <img src="https://img.shields.io/badge/Swift-SwiftUI-F05138?logo=swift&logoColor=white" alt="Swift and SwiftUI">
+  <img src="https://img.shields.io/badge/Apple%20Silicon-ready-8B5CF6" alt="Apple Silicon ready">
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/overview.jpg" alt="Sweep's storage overview: disk gauge, space breakdown and cleanup opportunities" width="900">
+</p>
 
 ## Features
 
@@ -9,6 +25,17 @@ A native macOS app that shows what's filling up your disk and helps you clean it
 - **Space Map** – click through folders to see what's big.
 - **Applications** – installed apps by size and when you last opened them.
 - **Access & Status** (⌘,) – shows which permissions Sweep has and how to fix missing ones.
+
+<table>
+  <tr>
+    <td><img src="docs/screenshots/developer-caches.jpg" alt="Developer Caches section with items ticked for cleaning"></td>
+    <td><img src="docs/screenshots/space-map.jpg" alt="Space Map listing home folders by size"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Pick exactly what to clean</sub></td>
+    <td align="center"><sub>Explore any folder by size</sub></td>
+  </tr>
+</table>
 
 ## Safe by design
 
@@ -48,7 +75,11 @@ If a `Sweep.zip` is attached to a release, unzip it and move **Sweep** to Applic
 | Docker Desktop running | Showing and cleaning Docker data | Only if you use Docker |
 | Ollama running | Listing and removing individual models | Only if you use Ollama |
 
-Sweep asks for Full Disk Access on first launch. To grant it, open **System Settings → Privacy & Security → Full Disk Access**, click **+** and choose Sweep.
+Sweep asks for Full Disk Access on first launch. To grant it, open **System Settings → Privacy & Security → Full Disk Access**, click **+** and choose Sweep. **Sweep → Settings…** (⌘,) shows what's granted at any time:
+
+<p align="center">
+  <img src="docs/screenshots/settings.jpg" alt="Access and Status settings showing each permission's state" width="440">
+</p>
 
 > Sweep isn't signed with an Apple developer certificate, so macOS treats each new build as a different app. After rebuilding, remove the old Sweep entry from Full Disk Access and add the new one.
 
